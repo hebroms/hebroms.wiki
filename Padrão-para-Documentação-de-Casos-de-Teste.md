@@ -1,5 +1,3 @@
-# Padrão para Documentação de Casos de Teste
-
 ## 1. Introdução
 Este documento estabelece o padrão para:
 - 📝 Criação de casos de teste
